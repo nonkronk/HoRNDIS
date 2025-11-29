@@ -245,7 +245,7 @@
 				ONLY_ACTIVE_ARCH = YES;
 				"OTHER_CPLUSPLUSFLAGS[arch=*]" = "-Wno-inconsistent-missing-override";
 				PRESERVE_DEAD_CODE_INITS_AND_TERMS = YES;
-				SDKROOT = macosx10.11;
+				SDKROOT = macosx;
 				SYMROOT = "${SRCROOT}/build";
 			};
 			name = Debug;
@@ -299,7 +299,7 @@
 				MACOSX_DEPLOYMENT_TARGET = 10.11;
 				"OTHER_CPLUSPLUSFLAGS[arch=*]" = "-Wno-inconsistent-missing-override";
 				PRESERVE_DEAD_CODE_INITS_AND_TERMS = YES;
-				SDKROOT = macosx10.11;
+				SDKROOT = macosx;
 				SYMROOT = "${SRCROOT}/build";
 			};
 			name = Release;
